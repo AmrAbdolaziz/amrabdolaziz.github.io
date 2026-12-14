@@ -1,8 +1,17 @@
-// أضف كل كتاب بين القوسين المربعين، وافصل بين الكتب بفاصلة.
-// هذا مثال غير منشور؛ غيّر demo إلى false بعد إضافة ملفاتك الحقيقية.
+
 window.BOOKS = [
- {title:'عنوان الكتاب الأول',category:'الفكر السياسي',year:'',pages:'',description:'نبذة تعريفية عن الكتاب تضاف هنا.',cover:'covers/sample.svg',pdf:'',demo:true},
- {title:'عنوان الكتاب الثاني',category:'الفكر الإسلامي',year:'',pages:'',description:'نبذة تعريفية عن الكتاب تضاف هنا.',cover:'covers/sample.svg',pdf:'',demo:true},
- {title:'عنوان الكتاب الثالث',category:'العلاقات الدولية',year:'',pages:'',description:'نبذة تعريفية عن الكتاب تضاف هنا.',cover:'covers/sample.svg',pdf:'',demo:true}
+  {
+    title: 'بر الزنج',
+    category: 'رواية تاريخية',
+    year: '2020',
+    pages: '100',
+    description: 'ن
+ناصر (راكان) الحق دوما، وأيد كل من سعى في دفع الباطل، وتنقل بين البلدان والجزر، وأقام في القلاع والقيود، وعاشر السلاطين والعبيد، فتكاثرت في حياته الاستفسارات عن حقيقة السياسة، ويسائل نفسه هل العمل لازم أم مكروه، وهل الجهر صواب أم خطأ، وهل الصمت اجتهاد أم مؤامرة، وهل الطيش وأفن أم إعذار إلى الله؟!
+.',
+    cover: 'covers/political-thought.jpg',
+    pdf: 'pdf/political-thought.pdf',
+    demo: false
+  }
 ];
+
 window.ARTICLES = [];
