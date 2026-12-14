@@ -29,6 +29,16 @@ window.BOOKS = [
     "cover": "covers/518c1436-ba7a-4cbe-a7d7-b76f1b763779.jpg",
     "pdf": "pdf/667fbc1f-df8e-499f-983c-a25cfcb76b9a.pdf",
     "demo": false
+  },
+  {
+    "title": "الداروينية المتأسلمة",
+    "category": "فكر علمي",
+    "year": "2021",
+    "pages": "160",
+    "description": "",
+    "cover": "covers/286f9ce2-400c-4656-8b5d-f14bc02b03de.jpg",
+    "pdf": "pdf/513a3b6e-d324-4a28-acf8-4533aa70a36e.pdf",
+    "demo": false
   }
 ];
 window.ARTICLES = [];
