@@ -9,6 +9,16 @@ window.BOOKS = [
     "cover": "covers/9f816d35-ee20-4276-8aa8-edac9620ddb5.jpg",
     "pdf": "pdf/42c28a85-1d5e-47ec-9f24-3329438d444b.pdf",
     "demo": false
+  },
+  {
+    "title": "رواية اللؤلؤ الأحمر",
+    "category": "رواية تاريخية",
+    "year": "2020",
+    "pages": "73",
+    "description": "",
+    "cover": "covers/d37d9ff4-2cfa-4a83-b4f7-0c105cda8dd9.jpg",
+    "pdf": "pdf/38d0251d-155a-4176-99fc-4f31b85a121a.pdf",
+    "demo": false
   }
 ];
 window.ARTICLES = [];
